@@ -1,0 +1,14 @@
+{
+  "app_title": "NoPSN PKG Toolbox",
+  "tab_info": "Information",
+  "tab_extract": "Extract",
+  "tab_explorer": "Explorer",
+  "tab_wallpaper": "Wallpapers",
+  "open_pkg": "Open PKG",
+  "drag_drop_hint": "Drag & drop PKG here or click Open",
+  "extract_selected": "Extract Selected",
+  "theme_light": "Light",
+  "theme_dark": "Dark",
+  "language": "Language"
+}
+

@@ -1,0 +1,13 @@
+{
+  "app_title": "NoPSN PKG Toolbox",
+  "tab_info": "المعلومات",
+  "tab_extract": "فك الضغط",
+  "tab_explorer": "استكشف",
+  "tab_wallpaper": "الخلفيات",
+  "open_pkg": "فتح الـ PKG",
+  "drag_drop_hint": "امسك والقي هنا او اضغط فتح للوصول لملف الـ PKG",
+  "extract_selected": "فك الضغط عن الملف المختار",
+  "theme_light": "فاتح",
+  "theme_dark": "غامق",
+  "language": "اللغة"
+}

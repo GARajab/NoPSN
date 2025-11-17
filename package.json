@@ -1,0 +1,13 @@
+{
+  "pieces": [
+    {
+      "fileOffset": 0,
+      "fileSize": 85458944,
+      "url": "http://192.168.100.243:8080/FPKGi_v1.00.0-release.pkg",
+      "hashValue": "0000000000000000000000000000000000000000"
+    }
+  ],
+  "originalFileSize": 85458944,
+  "packageDigest": "0000000000000000000000000000000000000000",
+  "numberOfSplitFiles": 1
+}
